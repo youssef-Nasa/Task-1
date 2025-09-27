@@ -258,7 +258,7 @@
         </fieldset>
         <fieldset>
             <legend>Project Details</legend>
-            <table width="100%">
+            <table width="70%">
                 <thead></thead>
                 <tbody>
                     <tr>
@@ -270,7 +270,7 @@
                         <td>
                             <label for="Prod">Project Description:* </label>
 
-                            <input type="text" name="Prodes" id="Prod">
+                            <textarea name="project des" id="prod"></textarea>
                         </td>
                     </tr>
                     <tr>
@@ -334,24 +334,23 @@
                             <input id="" type="checkbox" value="" name="req">
                             <label for="">Maintenance & Support </label>
                         </td>
-
                     </tr>
                     <tr>
                         <td>
-                            How did you hear about me ?
-                        </td>
-                        <td>
-                            <select name="source">
+                            <label for="s"> How did you hear about me ?</label>
+                            <select name="source" id="s">
                                 <option value="select" selected hidden disabled> --select source</option>
                                 <option value="face">Facebook</option>
                                 <option value="ing">Instgarm</option>
                                 <option value="li">linked in</option>
                             </select>
                         </td>
-
                     </tr>
+
                 </tbody>
             </table>
+
+
         </fieldset>
         <button style="background-color: blue;color: white;">Send Message</button>
         <button type="reset" style="background-color:red;color: white;">Clear Form</button>
